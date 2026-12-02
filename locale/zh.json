@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "name": "记忆管理",
+    "description": "在设置页中直接查看和编辑核心记忆（USER / MEMORY）、Alice 人格设定以及 OpenViking 自动记忆库文件。"
+  }
+}

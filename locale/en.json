@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "name": "Memory Manager",
+    "description": "View and edit Hermes-style core memory (USER / MEMORY), Alice persona, and OpenViking memory files inside Settings."
+  }
+}

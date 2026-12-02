@@ -1,0 +1,6 @@
+# Host half of dsh-alice-memory:
+# registers /plugins/memory-panel/* routes on ctx.webServer to read and edit
+# ~/.dsh/AGENTS.md core memory / persona blocks and ~/.openviking memory files.
+- insert:
+    - id: memory-panel
+      name: 'dsh-alice-memory'
